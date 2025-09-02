@@ -1,68 +1,81 @@
 # Skillivion Internship Platform 🚀  
 
-**Author:** Uzain Mohid  
-**Brand:** Skillivion (EdTech Startup)  
-
-## 🌟 About Skillivion  
-Skillivion is my startup brand focused on **empowering students, freshers, and professionals** with the right skills, internships, and industry exposure.  
-
-This project — **Skillivion Internship Platform** — is an open-source ReactJS web app designed to connect students with internships, mentors, and skill-building opportunities. In the future, it will be hosted on a custom domain with live servers, but for now, this repository serves as the base for development and collaboration.  
+![React](https://img.shields.io/badge/Frontend-ReactJS-61DBFB?style=for-the-badge&logo=react&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Styling-TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vercel](https://img.shields.io/badge/Deployed%20On-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open%20Source-Contributions%20Welcome-blue?style=for-the-badge)
 
 ---
 
-## 🔑 Key Features  
+**Author:** Uzain Mohid  
+**Brand:** Skillivion (EdTech Startup)  
 
-- 👤 **User Authentication** (Student & Recruiter sign-up/login)  
-- 🎓 **Student Dashboard**: Personalized profile, skill progress, resume upload  
-- 💼 **Internship Listings**: Browse, apply, and track internships  
-- 🏢 **Recruiter Dashboard**: Post internships, manage applications  
-- 🤝 **Mentor Connect**: Guidance from industry mentors  
-- 📊 **Analytics**: Track applications, student growth & recruiter insights  
-- 🔔 **Notifications**: Email/Platform alerts for deadlines & offers  
-- 📱 **Responsive UI** built in ReactJS + TailwindCSS  
+🌍 **Live Demo:** [https://skillivion-internship-platform.vercel.app](https://skillivion-internship-platform.vercel.app)  
+
+---
+
+## 🌟 About Skillivion  
+Skillivion is an **EdTech startup brand** dedicated to empowering students, freshers, and professionals with the right skills, internship opportunities, and mentorship.  
+
+The **Skillivion Internship Platform** is an open-source ReactJS web application that connects students with internships, mentors, and recruiters. It is designed for scalability and collaboration, with the aim of becoming a complete ecosystem for learning and professional growth.  
+
+---
+
+## 🔑 Features  
+
+- 👤 **User Authentication** — Student & Recruiter login/signup  
+- 🎓 **Student Dashboard** — Profile, resume upload, skill tracking  
+- 💼 **Internship Listings** — Browse, apply, and track applications  
+- 🏢 **Recruiter Dashboard** — Post internships, manage applicants  
+- 🤝 **Mentor Connect** — Industry mentors offering guidance  
+- 📊 **Analytics Dashboard** — Track applications & growth  
+- 🔔 **Notifications** — Deadlines, offers, updates  
+- 📱 **Responsive Design** — Optimized for all devices  
 
 ---
 
 ## 🛠️ Tech Stack  
 
 - **Frontend:** ReactJS, TailwindCSS  
-- **Backend (Future):** Node.js, Express.js, MongoDB  
+- **Backend (Upcoming):** Node.js, Express.js, MongoDB  
 - **Authentication:** JWT / Firebase (planned)  
-- **Deployment:** GitHub Pages / Vercel (currently planned, not live yet)  
+- **Deployment:** Vercel ([Live Link](https://skillivion-internship-platform.vercel.app))  
+
+---
+
+## 🚀 Roadmap  
+
+- ✅ ReactJS Frontend (MVP)  
+- 🚧 Backend Integration (Node.js + MongoDB)  
+- 🚀 Custom Domain Deployment (`skillivion.com`)  
+- 📲 Mobile App Version (React Native / Flutter)  
 
 ---
 
 ## 🤝 Contribution Guidelines  
 
-We welcome contributions! Here’s how you can help:  
+We welcome contributions from developers, designers, and innovators.  
 
-1. **Fork** the repo  
-2. Create your feature branch:  
-   ```bash
-   git checkout -b feature-name
-3. Commit your changes:
+1. **Fork** this repository  
+2. Create a feature branch:
+3. Commit changes:
 
 git commit -m "Added feature-name"
 
 
-4. Push to your branch:
+4. Push branch:
 
 git push origin feature-name
 
 
 Open a Pull Request 🎉
 
-📌 Roadmap
-
-✅ Build ReactJS frontend
-
-🚧 Add backend with Node.js & MongoDB
-
-🚀 Deploy live on domain skillivion.com (future)
-
-📲 Build mobile app version
-
 📧 Contact
 
-For queries & collaborations:
-Uzain Mohid — uzainmohid@gmail.com
+For queries, collaborations, or internship partnerships:
+
+Uzain Mohid
+📩 uzainmohid@gmail.com  
+   ```bash
+   git checkout -b feature-name
